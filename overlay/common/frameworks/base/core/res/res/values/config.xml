@@ -52,6 +52,8 @@
         <item>com.shannon.imsservice</item>
         <!-- MediaTek ImsService -->
         <item>com.mediatek.ims</item>
+        <!-- Face unlock -->
+        <item>com.libremobileos.faceunlock</item>
     </string-array>
 
     <!-- Set this to true to enable the platform's auto-power-save modes like doze and
